@@ -8,11 +8,11 @@ O projeto reúne cinco países, cada um representando um continente, com duas re
 
 Países participantes
 
-* 🇧🇷 Brasil
-* 🇯🇵 Japão
-* 🇦🇺 Austrália
-* 🇮🇹 Itália
-* 🇲🇦 Marrocos
+* `BR` Brasil
+* `JP` Japão
+* `AU` Austrália
+* `IT` Itália
+* `MA` Marrocos
 
 Tecnologias utilizadas
 
