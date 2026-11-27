@@ -11,7 +11,7 @@ Países participantes
 * 🇧🇷 Brasil
 * 🇯🇵 Japão
 * 🇦🇺 Austrália
-* 🇮🇹 Itália
+* IT Itália
 * 🇲🇦 Marrocos
 
 Tecnologias utilizadas
